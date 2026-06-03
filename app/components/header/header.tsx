@@ -14,5 +14,5 @@ export default function Header() {
             <li><Link href="/">사용자정보</Link></li>  {/* 여긴 나중에 state로 관리 */}
         </ul>
     </div>
-  )
+  ) 
 }
