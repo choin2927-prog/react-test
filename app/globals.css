@@ -1,17 +1,11 @@
 :root {
-  --background: #ffffff;
+  --background: #000;
   --foreground: #171717;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 html {
-  height: 100%;
+
 }
 
 html,
@@ -21,15 +15,16 @@ body {
 }
 
 body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
+  background-color:var(--background);
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+.wrap {
+  height: 100dvh;
+}
+
 
 * {
   box-sizing: border-box;
@@ -42,8 +37,5 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
-}
+li {list-style:none;}
+
